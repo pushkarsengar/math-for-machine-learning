@@ -1,0 +1,1 @@
+Statistics is the foundation of Data Science and Machine Learning. It helps us collect, analyze, and interpret data, identify patterns, make predictions, and evaluate machine learning models.
