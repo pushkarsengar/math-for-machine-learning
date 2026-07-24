@@ -1,0 +1,1 @@
+Data is a collection of raw facts, figures, or observations. After processing and analysis, data becomes meaningful information that helps in decision-making
